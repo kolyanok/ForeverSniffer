@@ -1,0 +1,61 @@
+{
+  "client_version": "1.60.1.71139",
+  "architecture": "arm64",
+  "image_base": "0x100000000",
+  "universal_sha256": "34547f0b75dbcf99af2e0ec1cc71ab80092e1b487ea0217b94795ab6a015a3a0",
+  "arm64_slice_sha256": "0f9972db3399d0ca53dc600b59c7826fb3f4c960f5978572ab5cd38a3ae57570",
+  "decrypted_text_sha256": "33108d06776b912e10510b44e8f1896cf0045c0842928dea2394681573ecbdb3",
+  "send": {
+    "name": "NetClient_Send2 inferred",
+    "rva": "0x10a75bc",
+    "entry_bytes": "ff4302d1fc6f03a9fa6704a9f85f05a9",
+    "registers": {
+      "x0": "NetClient*",
+      "x1": "CDataStore*",
+      "x2": "connection index or automatic selector"
+    },
+    "netclient_state_offset": "0xb0",
+    "required_netclient_state": 5,
+    "store_data_pointer_offset": "0x8",
+    "store_capacity_offset": "0x10",
+    "store_size_offset": "0x14",
+    "store_read_position_offset": "0x18",
+    "opcode_size": 4,
+    "explicit_connection_indices": [
+      0,
+      1
+    ]
+  },
+  "receive": {
+    "name": "NetClient_HandleData inferred",
+    "rva": "0x10a7d50",
+    "entry_bytes": "ff4306d1fc6f14a9f85f15a9f65716a9",
+    "registers": {
+      "x0": "NetClient*",
+      "x1": "connection object*",
+      "x2": "opaque context",
+      "x3": "packet buffer*",
+      "w4": "packet length including opcode"
+    },
+    "netclient_connection_pointer_array_offset": "0x1b8",
+    "connection_count": 4,
+    "per_connection_flags_offset": "0x248",
+    "per_connection_stride": "0x148",
+    "handshake_complete_bit": 0,
+    "skip_opcodes": [
+      "0x4e000d",
+      "0x4e000e"
+    ],
+    "greeting_length": 52,
+    "greeting_ascii": "WORLD OF WARCRAFT CONNECTION - SERVER TO CLIENT - V2",
+    "opcode_size": 4
+  },
+  "text": {
+    "preferred_va": "0x100005800",
+    "size": "0x2ea67e8",
+    "file_offset": "0x5800"
+  },
+  "diagnostic_executable_sha256": "4532a7a03d14c2ce3fe36437801df1f3addbc837ff3c941115e1b8864ccd4e4c",
+  "diagnostic_library_sha256": "56a9b0aa1eb533a072d58f952163f9807b3158071e8235c6a6234161ec528375",
+  "capture_control": "local Unix socket, standby until START"
+}

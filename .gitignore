@@ -1,0 +1,18 @@
+# Local client copies and capture data
+*.app/
+*.pkt
+*.pcap
+*.pcapng
+*.dylib
+*.log
+captures/
+backups/
+prepared-client/
+installation.json
+verification.json
+# Build/cache/editor files
+__pycache__/
+*.py[cod]
+.DS_Store
+build/
+dist/
